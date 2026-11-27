@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Acessórios funcionais para tecnologia, trabalho e rotina.">
+  <title>orbe — tecnologia no seu ritmo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner">
+    <span class="demo-dot" aria-hidden="true"></span>
+    Compras indisponíveis no momento — os preços precisam de confirmação
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="orbe, início">
+      <span class="brand-mark" aria-hidden="true">o</span>
+      <span>orbe</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#colecao">Produtos</a>
+      <a href="#sobre">Sobre a Orbe</a>
+      <a href="#informacoes">Informações</a>
+    </nav>
+
+    <div class="header-actions">
+      <label class="search-box">
+        <span class="sr-only">Buscar produtos</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <input id="search-input" type="search" placeholder="Buscar" autocomplete="off">
+      </label>
+      <button class="cart-trigger" id="cart-open" type="button" aria-label="Abrir sacola, 0 itens">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Tecnologia para o dia a dia</p>
+        <h1 id="hero-title">Seu espaço.<br><em>Do seu jeito.</em></h1>
+        <p class="hero-description">Acessórios simples e funcionais para acompanhar suas ideias, sua rotina e tudo o que vem pela frente.</p>
+        <a class="button button-dark" href="#colecao">Explorar produtos <span aria-hidden="true">↗</span></a>
+        <div class="hero-note">
+          <span class="note-icon" aria-hidden="true">✳</span>
+          <span>Escolhas úteis, sem complicação.</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de acessórios de tecnologia sobre uma mesa">
+        <div class="art-sun"></div>
+        <div class="art-shadow"></div>
+        <div class="art-laptop">
+          <div class="laptop-screen"><span>o</span></div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="art-mouse"><span></span></div>
+        <div class="art-cable"><span></span></div>
+        <div class="art-label">everyday<br>essentials</div>
+        <div class="art-spark art-spark-one">✳</div>
+        <div class="art-spark art-spark-two">✳</div>
+      </div>
+      <div class="hero-index"><span>01</span> / 03</div>
+    </section>
+
+    <section class="benefits" aria-label="Informações da loja">
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">↗</span><span>Eletrônicos de uso cotidiano</span></div>
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">◇</span><span>Descrições claras, sem exageros</span></div>
+      <div class="benefit"><span class="benefit-icon" aria-hidden="true">○</span><span>Frete grátis previsto para todo o Brasil</span></div>
+    </section>
+
+    <section class="collection section-wrap" id="colecao" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Peças para acompanhar você</p>
+          <h2 id="collection-title">Pequenos detalhes.<br><em>Boa diferença.</em></h2>
+        </div>
+        <p class="section-description">Acessórios para organizar seu espaço e conectar seus dispositivos com simplicidade.</p>
+      </div>
+
+      <div class="collection-toolbar">
+        <div class="filter-list" role="group" aria-label="Filtrar produtos">
+          <button class="filter-button is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>03</span></button>
+          <button class="filter-button" type="button" data-filter="audio" aria-pressed="false">Áudio</button>
+          <button class="filter-button" type="button" data-filter="mesa" aria-pressed="false">Mesa</button>
+          <button class="filter-button" type="button" data-filter="energia" aria-pressed="false">Energia</button>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite">03 produtos</p>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="audio" data-name="fone bluetooth jbl tune 520bt">
+          <div class="product-image image-headphones">
+            <span class="product-index">01 / OR</span>
+            <svg viewBox="0 0 420 300" role="img" aria-label="Ilustração original de fones de ouvido sem fio">
+              <ellipse cx="211" cy="238" rx="101" ry="16" fill="#c6c1b4" opacity=".42"/>
+              <path d="M119 170v-30a92 92 0 0 1 184 0v30" fill="none" stroke="#55594f" stroke-width="20" stroke-linecap="round"/>
+              <path d="M129 144v49c0 12-10 22-22 22h-7c-12 0-22-10-22-22v-33c0-12 10-22 22-22h7c12 0 22 10 22 22Zm184 0v49c0 12 10 22 22 22h7c12 0 22-10 22-22v-33c0-12-10-22-22-22h-7c-12 0-22 10-22 22Z" fill="#d8d8d1" stroke="#77796f" stroke-width="4"/>
+              <path d="M94 175v25m244-25v25" stroke="#a3a697" stroke-width="4" stroke-linecap="round"/>
+              <path d="M160 111c12-12 30-19 51-19s39 7 51 19" fill="none" stroke="#a9aaa2" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="210" cy="140" r="4" fill="#b3b7ac"/>
+            </svg>
+            <button class="quick-add" type="button" data-add="jbl-tune-520bt" aria-label="Adicionar Fone JBL Tune 520BT à sacola">+</button>
+          </div>
+          <div class="product-info">
+            <div><p class="product-category">Áudio</p><h3>Fone JBL Tune 520BT</h3></div>
+            <p class="product-price">R$ 279,00</p>
+          </div>
+          <p class="product-description">Fone sem fio com Bluetooth 5.3. Autonomia anunciada de até 57 h, conforme condições de uso.</p>
+          <p class="product-stock">Estoque informado: 10 unidades</p>
+        </article>
+
+        <article class="product-card" data-category="mesa" data-name="mouse sem fio logitech m170">
+          <div class="product-image image-mouse">
+            <span class="product-index">02 / OR</span>
+            <svg viewBox="0 0 420 300" role="img" aria-label="Ilustração original de mouse sem fio">
+              <ellipse cx="216" cy="223" rx="93" ry="18" fill="#c4bcae" opacity=".5"/>
+              <path d="M215 67c-43 0-72 34-72 88v27c0 41 30 67 72 67s72-26 72-67v-27c0-54-29-88-72-88Z" fill="#e9e7de"/>
+              <path d="M215 69v69" stroke="#a9a69d" stroke-width="3"/>
+              <rect x="208" y="98" width="14" height="27" rx="7" fill="#b4b1a7"/>
+              <circle cx="215" cy="185" r="3" fill="#c2c0b5"/>
+              <rect x="314" y="207" width="35" height="22" rx="4" fill="#8c8f82" transform="rotate(-12 314 207)"/>
+              <path d="m324 212 17-4" stroke="#d8d8d1" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <button class="quick-add" type="button" data-add="logitech-m170" aria-label="Adicionar Mouse Logitech M170 à sacola">+</button>
+          </div>
+          <div class="product-info">
+            <div><p class="product-category">Mesa & trabalho</p><h3>Mouse sem fio Logitech M170</h3></div>
+            <p class="product-price">R$ 69,90</p>
+          </div>
+          <p class="product-description">Modelo compacto e ambidestro, com receptor USB e conexão sem fio.</p>
+          <p class="product-stock">Estoque informado: 10 unidades</p>
+        </article>
+
+        <article class="product-card" data-category="energia" data-name="carregador samsung 25w usb-c">
+          <div class="product-image image-charger">
+            <span class="product-index">03 / OR</span>
+            <svg viewBox="0 0 420 300" role="img" aria-label="Ilustração original de carregador de parede USB-C">
+              <ellipse cx="211" cy="239" rx="94" ry="14" fill="#c8c0b1" opacity=".42"/>
+              <rect x="134" y="79" width="131" height="141" rx="20" fill="#5f6358"/>
+              <rect x="146" y="92" width="107" height="114" rx="13" fill="#74796b"/>
+              <path d="M164 77V58c0-8 6-14 14-14h14v35m28-2V58c0-8 6-14 14-14h14v37" fill="#c6c7bc" stroke="#85877d" stroke-width="4" stroke-linejoin="round"/>
+              <rect x="182" y="117" width="36" height="13" rx="5" fill="#34382f"/>
+              <path d="M207 220v20c0 23 24 33 49 33 25 0 41-10 41-31v-17" fill="none" stroke="#85877d" stroke-width="7" stroke-linecap="round"/>
+              <rect x="285" y="216" width="20" height="17" rx="5" fill="#c6c7bc" stroke="#85877d" stroke-width="3"/>
+              <path d="M293 221v7m5-7v7" stroke="#85877d" stroke-width="2"/>
+              <circle cx="199" cy="163" r="4" fill="#b8bea7"/>
+            </svg>
+            <button class="quick-add" type="button" data-add="samsung-adapter" aria-label="Adicionar Carregador Samsung 25 W à sacola">+</button>
+          </div>
+          <div class="product-info">
+            <div><p class="product-category">Energia</p><h3>Carregador Samsung USB-C 25 W</h3></div>
+            <p class="product-price">R$ 261,70</p>
+          </div>
+          <p class="product-description">Fonte USB-C com potência máxima de 25 W para dispositivos compatíveis; cabo incluído no kit de referência.</p>
+          <p class="product-stock">Estoque informado: 10 unidades</p>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Nenhum produto encontrado. Tente outra busca.</p>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-art" aria-hidden="true">
+        <div class="about-circle"></div>
+        <div class="about-card about-card-one"><span>01</span><i></i><i></i><i></i></div>
+        <div class="about-card about-card-two"><span class="about-symbol">o</span><span>menos ruído<br>mais intenção</span></div>
+        <span class="about-spark">✳</span>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">Sobre a Orbe</p>
+        <h2>O que é útil<br>fica por perto.</h2>
+        <p>A Orbe reúne acessórios para tecnologia e itens de uso cotidiano, com descrições diretas e foco no que cada produto faz.</p>
+        <a class="text-link" href="#informacoes">Conheça as informações da loja <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="store-policies section-wrap" id="informacoes" aria-labelledby="policies-title">
+      <p class="eyebrow">Informações da loja</p>
+      <h2 id="policies-title">Transparência antes da compra.</h2>
+      <p class="policy-intro-copy">Consulte as condições de entrega, atendimento e uso.</p>
+
+      <details class="policy-detail" id="dados-da-loja">
+        <summary>Dados da loja e responsável</summary>
+        <div class="policy-detail-body">
+          <p>Os dados abaixo foram informados pelo responsável e ainda precisam de validação cadastral. Esta página não recebe pedidos.</p>
+          <ul class="policy-list">
+            <li><strong>Razão social informada:</strong> Oliveira e Nobre Supermercado LTDA.</li>
+            <li><strong>Nome comercial informado:</strong> Orbe.</li>
+            <li><strong>CNPJ informado:</strong> 05.154.589/0001-04.</li>
+            <li><strong>Endereço informado:</strong> Rua Barão do Rio Branco, 65, Centro, Santana do Ipanema/AL.</li>
+            <li><strong>Contato informado:</strong> <a href="mailto:contato@orbebrasileletronicos.com.br">contato@orbebrasileletronicos.com.br</a>; funcionamento ainda não verificado.</li>
+          </ul>
+          <p>As marcas pertencem aos seus fabricantes. Não há vínculo, patrocínio ou aprovação por eles.</p>
+        </div>
+      </details>
+
+      <details class="policy-detail" id="entrega">
+        <summary>Entrega, frete e prazos</summary>
+        <div class="policy-detail-body">
+          <p>Condições previstas pelo responsável: frete grátis para todo o Brasil e entrega estimada entre 7 e 12 dias. Esta página não processa pedidos.</p>
+        </div>
+      </details>
+
+      <details class="policy-detail" id="trocas">
+        <summary>Trocas, devoluções e reembolsos</summary>
+        <div class="policy-detail-body">
+          <p>Esta política será aplicada quando a loja estiver recebendo pedidos. Para solicitar atendimento, envie uma mensagem para <a href="mailto:contato@orbebrasileletronicos.com.br">contato@orbebrasileletronicos.com.br</a> com a identificação do pedido e uma descrição da solicitação. O funcionamento do endereço ainda precisa ser confirmado.</p>
+          <p><strong>Arrependimento:</strong> em compras feitas fora do estabelecimento comercial, o consumidor pode desistir em até 7 dias a partir da contratação ou do recebimento do produto, sem necessidade de justificativa. A devolução não terá custo para o consumidor, e os valores pagos serão restituídos integralmente, conforme o Código de Defesa do Consumidor.</p>
+          <p><strong>Produto com defeito:</strong> para produtos duráveis, o prazo legal para reclamar de vícios aparentes é de 90 dias a partir da entrega; no caso de vício oculto, conta-se da sua evidência. Em regra, se o vício não for sanado em até 30 dias, o consumidor poderá escolher a substituição, a restituição do valor pago ou o abatimento proporcional do preço, observadas as exceções legais.</p>
+          <p><strong>Como devolver:</strong> após receber a solicitação, a loja fornecerá as orientações para a devolução e o tratamento do reembolso ou troca, respeitando os direitos legais. Guarde o comprovante de compra e, quando possível, os acessórios recebidos. Embalagem original não é condição para exercer o direito de arrependimento.</p>
+          <p>Esta política não restringe outros direitos assegurados por lei.</p>
+        </div>
+      </details>
+
+      <details class="policy-detail" id="termos">
+        <summary>Termos de uso e compra</summary>
+        <div class="policy-detail-body">
+          <p>Os preços exibidos são referências e ainda precisam ser confirmados. O estoque informado é de 10 unidades por produto; a sacola não reserva itens. Pagamento e pedidos ainda não estão disponíveis. A sacola funciona apenas no navegador.</p>
+        </div>
+      </details>
+
+      <details class="policy-detail" id="privacidade">
+        <summary>Privacidade e dados</summary>
+        <div class="policy-detail-body">
+          <p>Esta página não possui formulário de pedido, coleta de dados de pagamento, analytics ou pixels de publicidade. A sacola pode ser salva no armazenamento local do navegador; ela não é enviada à loja.</p>
+        </div>
+      </details>
+
+      <details class="policy-detail" id="fontes">
+        <summary>Fontes dos produtos de referência</summary>
+        <div class="policy-detail-body">
+          <ul class="policy-list">
+            <li><a href="https://www.jbl.com.br/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9d85eb05/pdfs/JBL%20Tune%20520BT_%20Specsheet_PTBR.pdf" target="_blank" rel="noopener noreferrer">JBL Tune 520BT — ficha técnica do fabricante</a></li>
+            <li><a href="https://www.logitech.com/pt-br/shop/p/m170-wireless-mouse" target="_blank" rel="noopener noreferrer">Logitech M170 — página do fabricante</a></li>
+            <li><a href="https://www.samsung.com/br/mobile-accessories/25w-power-adapter-black-ep-t2510xbpgbr/" target="_blank" rel="noopener noreferrer">Carregador USB-C Samsung 25 W — página do fabricante</a></li>
+          </ul>
+          <p>Referências de preço do Magazine Luiza encontradas em resultados indexados: <a href="https://www.magazineluiza.com.br/fone-de-ouvido-bluetooth-jbl-tune-520bt-preto-harman/p/ajh0f855g8/ea/fobt/" target="_blank" rel="noopener noreferrer">JBL</a> (outubro de 2025), <a href="https://www.magazineluiza.com.br/mouse-sem-fio-preto-m170-logitech/p/jkjc5b93dh/in/rato/" target="_blank" rel="noopener noreferrer">Logitech</a> (outubro de 2026) e <a href="https://www.magazineluiza.com.br/carregador-de-parede-samsung-25w-com-cabo-ep-t2510xbpgbr-preto/p/hjgg4e36jk/te/cgpc/" target="_blank" rel="noopener noreferrer">Samsung</a> (agosto de 2025). Os preços não foram verificados em tempo real e podem ter mudado.</p>
+          <p>As ilustrações desta página são originais e não reproduzem as imagens ou logotipos dos fabricantes.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#"><span class="brand-mark" aria-hidden="true">o</span><span>orbe</span></a>
+        <p>Acessórios para tecnologia<br>no ritmo da sua rotina.</p>
+      </div>
+      <div class="footer-column">
+        <h2>Loja</h2>
+        <a href="#colecao">Produtos</a>
+        <a href="#sobre">Sobre a Orbe</a>
+      </div>
+      <div class="footer-column">
+        <h2>Informações</h2>
+        <a href="#entrega">Entrega</a>
+        <a href="#trocas">Trocas e devoluções</a>
+        <a href="#termos">Termos de uso</a>
+        <a href="#privacidade">Privacidade</a>
+      </div>
+      <div class="footer-column footer-contact">
+        <h2>Atendimento</h2>
+        <p><a href="mailto:contato@orbebrasileletronicos.com.br">contato@orbebrasileletronicos.com.br</a></p>
+        <p>Oliveira e Nobre Supermercado LTDA · CNPJ informado: 05.154.589/0001-04</p>
+        <p>Rua Barão do Rio Branco, 65, Centro, Santana do Ipanema/AL. Dados cadastrais e contato pendentes de validação.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Orbe — sem vínculo com os fabricantes.</p>
+      <a href="#dados-da-loja">Dados da empresa</a>
+      <span>Preços sujeitos a confirmação · sem vendas</span>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Sua sacola" aria-hidden="true">
+    <div class="drawer-header">
+      <div><p class="eyebrow">Orbe</p><h2>Sua sacola <span id="drawer-item-count">(0)</span></h2></div>
+      <button class="icon-button" id="cart-close" type="button" aria-label="Fechar sacola">×</button>
+    </div>
+    <div class="cart-items" id="cart-items" aria-live="polite"></div>
+    <div class="cart-empty" id="cart-empty">
+      <span aria-hidden="true">○</span>
+      <p>Sua sacola está vazia.</p>
+      <button class="text-link" id="continue-shopping" type="button">Continuar explorando <span aria-hidden="true">↗</span></button>
+    </div>
+    <div class="drawer-footer" id="drawer-footer" hidden>
+      <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-subtotal">R$ 0,00</strong></div>
+      <p>Limite de 10 unidades por produto. A sacola não reserva estoque. Pagamento e pedidos não estão disponíveis.</p>
+    </div>
+  </aside>
+  <div class="sr-only" id="announcer" aria-live="polite"></div>
+</body>
+</html>
